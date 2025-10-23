@@ -1,0 +1,156 @@
+:root {
+  --bg-color: rgb(22, 22, 22);
+  --font-color: rgb(231, 231, 231);
+  --bg-color2: rgb(20, 20, 20);
+}
+
+* {
+  font-family: Helvetica;
+  color: var(--font-color);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background-color: var(--bg-color);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  background-color: var(--bg-color2);
+  justify-content: space-between;
+  font-size: 32px;
+  padding-left: 1%;
+  padding-right: 1%;
+}
+
+header #logo {
+  display: inline;
+  font-size: 28px;
+  width: 250px;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+nav {
+  width: 60%;
+}
+
+nav {
+  font-size: 22px;
+  list-style: none;
+}
+
+nav ul {
+  text-align: right;
+  margin-right: 3%;
+}
+
+li {
+  display: inline;
+  margin-left: 5%;
+}
+
+.icon-steering-wheel {
+  font-size: 28px;
+}
+
+#banner {
+  display: flex;
+  position: relative;
+  margin-top: 40px;
+  margin-left: auto;
+  text-align: center;
+  margin-right: auto;
+  width: 80%;
+  height: 500px;
+  border: 5px solid var(--bg-color);
+  box-shadow: 0px 0px 24px 0px rgb(12, 12, 12);
+  border-radius: 15px;
+  background-size: cover;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+}
+
+#banner-shadow {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  opacity: 0.75;
+  background-color: var(--bg-color);
+  justify-content: center;
+  align-items: center;
+}
+
+#banner-img {
+  position: absolute;
+  z-index: 1;
+}
+
+#motto {
+  position: absolute;
+  z-index: 3;
+  font-size: 10vw;
+  text-shadow: 0px 0px 11px rgb(29, 29, 29);
+  font-weight: 500;
+}
+
+#zalety-info {
+  margin-top: 80px;
+  color: var(--font-color);
+  font-size: 3em;
+  text-align: center;
+  font-weight: bold;
+  text-shadow: 0px 0px 11px rgba(123, 123, 123, 0.726);
+}
+
+#zalety-container {
+  display: flex;
+  width: 85%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 500px;
+  align-items: center;
+  justify-content: center;
+}
+
+.zaleta-box {
+  background-color: var(--bg-color2);
+  width: 400px;
+  height: 300px;
+  border-radius: 30px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 16px 0px rgb(12, 12, 12);
+  margin-left: 40px;
+  display: flex;
+  flex-direction: column !important;
+  font-weight: bold;
+  text-shadow: 0px 0px 11px rgba(172, 172, 172, 0.527);
+}
+
+.zaleta-box span {
+  color: var(--font-color);
+  font-size: 100px;
+  margin-bottom: 10px;
+}
+
+/*responsywnosc*/
+
+@media (max-width: 800px) {
+  #zalety-container {
+    flex-direction: column;
+    height: auto; 
+    margin-top: 40px;
+  }
+
+  #zalety-container .zaleta-box {
+    width: 80%; 
+    margin-bottom: 40px; 
+  }
+}
